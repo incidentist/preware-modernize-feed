@@ -263,16 +263,16 @@ Maintainer: webOS Archive
 Source: {"LastUpdated":"1795187620", "Type":"Application", "Feed":"WOSA Modernize", "Category":"Modernize", "Title":"Preware", "FullDescription":"Preware, the webOS homebrew package manager (1.9.22). This build adds and enables the webOS Archive Modernize feed (TLS 1.2/1.3, root certificates, QupZilla, webOS CE) in the default feed set.<br><br><b>New since 1.9.18:</b> reads the OS version correctly on webOS CE 3.1.0, and turns the per-version patch and kernel feeds off there, since nothing is published for 3.1 (earlier builds added them with a broken address that failed on every Update Feeds). The package service no longer stops itself after a startup conflict, which could leave it parked on webOS CE. Uninstalling Preware now keeps the package service when Preware 2 is still installed. The App Museum feed is no longer offered, and is removed from Manage Feeds. <b>New in 1.9.21:</b> the package service no longer keeps restarting in the background after Preware is updated. <b>New in 1.9.22:</b> the PivotCE feed, which has gone offline, is removed from Manage Feeds, and Preware no longer asks for donations to WebOS Internals, which has disbanded.", "PostInstallFlags":"RestartLuna", "PostUpdateFlags":"RestartLuna", "Icon":"http://stacks.webosarchive.org/feeds/modernize/ipkgs/assets/icons/preware-icon.png", "Screenshots":["http://stacks.webosarchive.org/feeds/modernize/ipkgs/assets/screenshots/preware_screenshot1.png","http://stacks.webosarchive.org/feeds/modernize/ipkgs/assets/screenshots/preware_screenshot2.png","http://stacks.webosarchive.org/feeds/modernize/ipkgs/assets/screenshots/preware_screenshot3.png"]}
 
 Package: com.palm.app.preware2
-Version: 2.1.3
+Version: 2.1.5
 Depends: 
 Section: System Utilities
 Architecture: all
-MD5Sum: a6c1d4159861e59623c707fda500ff2f
-Size: 536312
-Filename: com.palm.app.preware2_2.1.3_arm.ipk
+MD5Sum: 58b192651283dcb4a75af220e8e6fe86
+Size: 542870
+Filename: com.palm.app.preware2_2.1.5_arm.ipk
 Description: Preware 2 homebrew package manager (alternate, in development)
 Maintainer: WebOS Ports
-Source: {"LastUpdated":"1791138975", "Type":"Application", "Feed":"WOSA Modernize", "Category":"Modernize", "Title":"Preware 2", "FullDescription":"An alternate version of Preware, the webOS homebrew package manager, currently in development by WebOS Ports. It installs alongside the original Preware and uses the same package service and feeds, including the webOS Archive Modernize feed.<br><br>Works on webOS 1.4.5 and later. No other packages are needed: Preware 2 carries its own copy of Enyo 2.<br><br><b>webOS 2.0.x to 2.1.2</b> (Pre 2, Veer, or a device meta-doctored to 2.0 or 2.1): first install the V8 Fix for webOS 2.0 and 2.1 from the original Preware and reboot. Without it, Preware 2 opens but its screens stay broken.", "MinWebOSVersion":"1.4.5", "MaxWebOSVersion":"3.9.9", "PostInstallFlags":"RestartLuna", "PostUpdateFlags":"RestartLuna", "Icon":"http://stacks.webosarchive.org/feeds/modernize/ipkgs/assets/icons/preware2-icon.png"}
+Source: {"LastUpdated":"1797242669", "Type":"Application", "Feed":"WOSA Modernize", "Category":"Modernize", "Title":"Preware 2", "FullDescription":"An alternate version of Preware, the webOS homebrew package manager, currently in development by WebOS Ports. It installs alongside the original Preware and uses the same package service and feeds, including the webOS Archive Modernize feed.<br><br>Works on webOS 1.4.5 and later. No other packages are needed: Preware 2 carries its own copy of Enyo 2.<br><br><b>webOS 2.0.x to 2.1.2</b> (Pre 2, Veer, or a device meta-doctored to 2.0 or 2.1): first install the V8 Fix for webOS 2.0 and 2.1 from the original Preware and reboot. Without it, Preware 2 opens but its screens stay broken.", "MinWebOSVersion":"1.4.5", "MaxWebOSVersion":"3.9.9", "PostInstallFlags":"RestartLuna", "PostUpdateFlags":"RestartLuna", "Icon":"http://stacks.webosarchive.org/feeds/modernize/ipkgs/assets/icons/preware2-icon.png"}
 
 Package: org.webosarchive.help-redirect
 Version: 1.0.0

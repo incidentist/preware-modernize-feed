@@ -45,7 +45,7 @@ device:
 - **Atlas:** remove the one-time `removeHandlersForAppId` note from both Atlas `FullDescription`s
   when 0.9.13 ships.
 - **Preware 1** (`~/Projects/preware`): check for uncommitted/unpushed work before building.
-  `Type=static` is in 1.9.21+; Preware 2 2.1.3 enforces it too.
+  `Type=static` is in 1.9.21+; Preware 2 2.1.3+ enforces it too.
 - **`~/Projects/webos-docs`:** had uncommitted changes (two-path layout collapsed). Commit when ready.
 - **staging/:** `swupdate-redirect` needs an UpdateDaemon binary patch
   (`staging/swupdate-redirect-FINDINGS.md`). `luna-update` (webOS CE 3.1.0 / LunaCE swap) bricked a
@@ -400,7 +400,7 @@ fixes upstream in `Herrie82/webos-synergy-revival`, `~/Projects/webos-core-apps`
   despite build.sh's "will NOT run properly" warning. Unsigned 1.9.22 (`dd5c4877…`) was installed and
   working on a bone-stock 3.0.5 TouchPad that had never had Preware (2026-11-20). Every Preware ipk
   this feed has shipped (1.9.17 onward) is unsigned.
-- **Preware 2** `com.palm.app.preware2` 2.1.3 (Enyo 2, WebOS Ports). Clone `~/Projects/webos-ports-preware`,
+- **Preware 2** `com.palm.app.preware2` 2.1.5 (Enyo 2, WebOS Ports; release build of webOS-ports/preware `26845ee`). Clone `~/Projects/webos-ports-preware`,
   `origin` = user's fork `codepoet80/preware2`, work on its default branch (**no feature branches**).
   PRs go to **webOS-ports/preware**, never a contributor's fork. Build with `build-legacy.sh`.
   Nothing may depend on it; not in roll-ups.
