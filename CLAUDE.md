@@ -326,7 +326,7 @@ fixes upstream in `Herrie82/webos-synergy-revival`, `~/Projects/webos-core-apps`
 - `btgamepad`: 1.1.0 (all TouchPads, in roll-up) + 1.2.0 (Go-only, device list lists both spellings;
   postinst jail rewrite gated on `opal|shortloin`; replaces 1.1.0's `/dev/input` bind mount with jailer
   `mknod`). Hardware-verified on a Go. `-go` in the filename is cosmetic.
-  1.3.0 = CE-only (`Min 3.1.0`/`Max 3.2.0`, `["TouchPad"]`; the fix ships baked into CE 3.2.1). It adds
+  1.3.0 = CE-only (`Min 3.1.0`/`Max 3.2.0`, `["TouchPad"]`; the fix ships baked into CE 3.3.0). It adds
   DS4 v2 support (SDP-wrapped descriptor, report-rate throttle). It came from another agent (source:
   `webos-hardware-tests` branch `btgamepad-1.3.0-ds4v2`, not on this Mac). We rebuilt `control.tar.gz`
   (`data.tar.gz` is verbatim): board guard, lib installed via temp+`mv` (the live lib is LD_PRELOADed
